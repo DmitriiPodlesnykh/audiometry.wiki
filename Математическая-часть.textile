@@ -3,3 +3,6 @@ _ΔL ~loud~  =  10 Log ~2~ x_
 
 Тогда:
 x = 2 ^ΔL/10^
+
+Loudness and Psychoacoustics quantity (perceived)
+http://www.sengpielaudio.com/calculator-loudness.htm
